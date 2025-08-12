@@ -11,8 +11,6 @@ jobs:
         - uses: actions/setup-node@v3
           with:
             node-version: "22"
-            cache: npm
-            cache-dependency-path: firebase-vscode/package-lock.json
         - run: npm i -g npm@9.5
         - run: node -v
         - run: npm -v
